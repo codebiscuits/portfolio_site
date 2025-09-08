@@ -183,9 +183,15 @@ nav .right span {
 }
 
 .grid figcaption {
-  position: relative;
-  bottom: 30%;
+  position: absolute;
+  bottom: 0%;
   z-index: 1;
+  color: var(--text-color);
+  /* background-color: rgba(255, 255, 255, 0.3); */
+  background-image: linear-gradient(to bottom, rgba(240, 250, 255, 0.7), rgba(240, 250, 255, 0.7) 50%, rgba(240, 250, 255, 0.0));
+  height: 100%;
+  width: 100%;
+  border-radius: 2px;
 }
 
 .tile {
